@@ -1,6 +1,6 @@
 ### Hola, soy German Loáisiga 👋 · *[English below](#hi-im-german-loáisiga-)*
 
-Desarrollo web, bases de datos, IA y automatización, desde Managua, Nicaragua (UTC−6). Trabajo 100 % remoto.
+Desarrollo web, bases de datos, IA y automatización, desde Managua, Nicaragua (UTC−6). Trabajo 100 % remoto. **[Ver mi CV](https://loaisigager.github.io/cv/)** ([PDF](https://loaisigager.github.io/cv/CV_German_Loaisiga_Medina_ES.pdf)).
 
 Construyo sistemas que usa gente real: un **ERP con punto de venta** para una carnicería y distribuidora (Laravel + PostgreSQL, ≈43.000 líneas y ≈1.500 pruebas) y una **automatización de auditorías de tiendas** con modelos de visión (Python, ≈6.400 líneas) que termina llenando una app de celular con adb + uiautomator, supervisado con scrcpy.
 
@@ -20,7 +20,7 @@ Construyo sistemas que usa gente real: un **ERP con punto de venta** para una ca
 
 ### Hi, I'm German Loáisiga 👋
 
-Web development, databases, AI and automation, from Managua, Nicaragua (UTC−6). Working 100% remote.
+Web development, databases, AI and automation, from Managua, Nicaragua (UTC−6). Working 100% remote. **[See my CV](https://loaisigager.github.io/cv/en.html)** ([PDF](https://loaisigager.github.io/cv/CV_German_Loaisiga_Medina_EN.pdf)).
 
 I build systems real people use: an **ERP with point of sale** for a butcher shop and meat distributor (Laravel + PostgreSQL, ≈43,000 lines and ≈1,500 tests) and a **retail store audit automation** with vision models (Python, ≈6,400 lines) that ends by filling in a phone app with adb + uiautomator, supervised with scrcpy.
 
