@@ -11,6 +11,7 @@ Construyo sistemas que usa gente real: un **ERP con punto de venta** para una ca
 | [ERP y punto de venta con IA](https://github.com/loaisigager/erp-pos-caso-de-estudio) | Caso de estudio con videos: facturación, lotes FIFO, kardex, analítica y chat de SQL con IA | Laravel · Livewire · PostgreSQL |
 | [Auditorías de tiendas con IA de visión](https://github.com/loaisigager/auditorias-ia-caso-de-estudio) | Caso de estudio: de las fotos a la encuesta llena, con evaluación de modelos y control de costos | Python · LLM de visión · adb |
 | [Asistente SQL con RAG](https://github.com/loaisigager/asistente-sql-rag) | Preguntas en español → SQL de solo lectura, con evaluación de modelos y pruebas | Python · FastAPI · Groq · Ollama |
+| [Texto a SQL en Cloudflare](https://github.com/loaisigager/texto-a-sql-cloudflare) | Preguntas en español → SQL en Cloudflare Workers, con filtro de solo lectura y costo por consulta | Next.js · TypeScript · Workers AI · D1 · KV |
 
 **Herramientas:** PHP (Laravel, Livewire) · Python · JavaScript (React, Next.js) · SQL (PostgreSQL, MySQL, SQLite) · APIs de LLM (Claude, Groq, Gemini, Ollama) · Excel avanzado · Linux y Nix.
 
@@ -31,6 +32,7 @@ I build systems real people use: an **ERP with point of sale** for a butcher sho
 | [ERP and point of sale with AI](https://github.com/loaisigager/erp-pos-caso-de-estudio) | Case study with videos: invoicing, FIFO lots, kardex, analytics and an AI SQL chat | Laravel · Livewire · PostgreSQL |
 | [Store audits with vision AI](https://github.com/loaisigager/auditorias-ia-caso-de-estudio) | Case study: from photos to a filled-in survey, with model evaluation and cost control | Python · vision LLMs · adb |
 | [SQL assistant with RAG](https://github.com/loaisigager/asistente-sql-rag) | Spanish questions → read-only SQL, with model evaluation and tests | Python · FastAPI · Groq · Ollama |
+| [Text to SQL on Cloudflare](https://github.com/loaisigager/texto-a-sql-cloudflare) | Spanish questions → SQL on Cloudflare Workers, with a read-only filter and cost per query | Next.js · TypeScript · Workers AI · D1 · KV |
 
 **Tools:** PHP (Laravel, Livewire) · Python · JavaScript (React, Next.js) · SQL (PostgreSQL, MySQL, SQLite) · LLM APIs (Claude, Groq, Gemini, Ollama) · advanced Excel · Linux and Nix.
 
